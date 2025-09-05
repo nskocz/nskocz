@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I am a student at the University of Waterloo, currently pursuing my degree in Electrical Engineering.
+
+If you would like to get in contact with me, please feel free to email me at njskoczk@gmail.com!
+
 <!--
 **nskocz/nskocz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
